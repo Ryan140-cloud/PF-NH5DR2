@@ -1,6 +1,6 @@
 # F:\Hackthon
 
-**PrivacyLens** — Privacy-Preserving AI Browser Agent · PECathon 2026 ·  Hackathon Project
+**PrivacyLens** — Privacy-Preserving AI Browser Agent · PECathon 2026 · Hackathon Project
 
 > Compute what is sensitive locally. Reason globally only on sanitized data.
 >
